@@ -1,6 +1,6 @@
 # Skill · Project Decision Skills for Codex
 
-[简体中文](README.md) | **English**
+[简体中文](README-ZH.md) | **English**
 
 These skills help Codex weigh trade-offs, define testable acceptance criteria, and use evidence to decide whether a proposed change is worth making.
 
