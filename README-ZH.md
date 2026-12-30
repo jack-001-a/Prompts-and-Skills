@@ -1,6 +1,6 @@
 # Skill · Codex 项目决策技能集
 
-**简体中文** | [English](README.en.md)
+**简体中文** | [English](README.md)
 
 这套技能帮助 Codex 明确项目中的取舍，写出可验证的验收标准，再用实际结果判断方案是否值得采用。
 
