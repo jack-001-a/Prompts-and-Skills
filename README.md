@@ -1,10 +1,16 @@
-# Skill · Project Decision Skills for Codex
+# Prompts and Skills
 
 [简体中文](README-ZH.md) | **English**
 
-These skills help Codex weigh trade-offs, define testable acceptance criteria, and use evidence to decide whether a proposed change is worth making.
+Use the [poteto prompt](prompts/poteto-prompt/poteto-26-12-31.md) to question a recommendation in an ongoing conversation. For decisions that span multiple tasks, add the [three Codex skills](skills/) and [`AGENTS.md`](AGENTS.md) to your project.
 
-The repository includes [three skills](skills/) and a companion [`AGENTS.md`](AGENTS.md) file. Each `SKILL.md` explains how to tackle a particular kind of decision. `AGENTS.md` tells Codex when to use each skill and how to record decisions for future work.
+## Revisit a recommendation
+
+Once the assistant has proposed a course of action, paste the [poteto prompt](prompts/poteto-prompt/poteto-26-12-31.md) into the same conversation. It asks how strongly the assistant stands behind its advice. No installation is required.
+
+For a decision you can check, follow up with a question about evidence. For example, if the assistant recommends caching drafts, ask the following question.
+
+> What evidence supports caching? What result would make you change your recommendation?
 
 ## How the skills work together
 
@@ -20,7 +26,7 @@ The missing paragraph means the change fails. Even if every paragraph is there, 
 
 ## Set up the skills in your project
 
-1. [Download and extract the repository](https://github.com/jack-001-a/Skill/archive/refs/heads/main.zip) or run `git clone https://github.com/jack-001-a/Skill.git`.
+1. [Download and extract the repository](https://github.com/jack-001-a/Prompts-and-Skills/archive/refs/heads/main.zip) or run `git clone https://github.com/jack-001-a/Prompts-and-Skills.git`.
 2. Copy the three directories inside [`skills/`](skills/) into `.agents/skills/` in your project. Keep each `SKILL.md` in its own directory.
 3. Copy [`AGENTS.md`](AGENTS.md) to your project root. If the file already exists, merge the relevant instructions and keep your existing project conventions.
 
