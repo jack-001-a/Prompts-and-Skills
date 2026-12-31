@@ -1,10 +1,16 @@
-# Skill · Codex 项目决策技能集
+# Prompts and Skills · 提示词与技能
 
 **简体中文** | [English](README.md)
 
-这套技能帮助 Codex 明确项目中的取舍，写出可验证的验收标准，再用实际结果判断方案是否值得采用。
+想追问一条建议有多大把握，可以直接使用 [poteto 提示词](prompts/poteto-prompt/poteto-26-12-31.md)。如果希望 Codex 在后续任务中沿用项目的决策依据，可以把[三个技能](skills/)和 [`AGENTS.md`](AGENTS.md) 加入项目。
 
-仓库包含[三份技能说明](skills/)和一份配套的 [`AGENTS.md`](AGENTS.md)。每份 `SKILL.md` 说明如何处理一类问题，`AGENTS.md` 约定何时使用这些技能，以及如何让后续任务复用已有结论。
+## 追问一条建议
+
+等助手给出建议后，把 [poteto 提示词](prompts/poteto-prompt/poteto-26-12-31.md)的原文粘贴到同一段对话里，询问它对这条建议有多大把握。无需安装技能。
+
+要判断建议是否值得采纳，还可以追问依据。比如，助手建议给草稿加缓存时，可以这样问。
+
+> 哪些证据支持给草稿加缓存？什么样的测试结果会让你改变建议？
 
 ## 三个技能怎么配合
 
@@ -18,9 +24,9 @@
 
 按这套标准，丢了最后一段的版本无法通过验收。即使正文完整，如果只是加载动画更早出现，用户也没有更早开始编辑。
 
-## 在项目中使用
+## 在项目中安装技能
 
-1. [下载仓库](https://github.com/jack-001-a/Skill/archive/refs/heads/main.zip)并解压，或运行 `git clone https://github.com/jack-001-a/Skill.git`。
+1. [下载仓库](https://github.com/jack-001-a/Prompts-and-Skills/archive/refs/heads/main.zip)并解压，或运行 `git clone https://github.com/jack-001-a/Prompts-and-Skills.git`。
 2. 把 [`skills/`](skills/) 下的三个子目录复制到目标项目的 `.agents/skills/` 下，保留各自的 `SKILL.md`。
 3. 把 [`AGENTS.md`](AGENTS.md) 放到目标项目根目录。已有同名文件时，合并需要的规则，保留项目原有约定。
 
